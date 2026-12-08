@@ -1,0 +1,4 @@
+condition,mean_plv,final_plv,phase_error_circ_std_rad,cue_rate_pct
+unpaced,0.4699,0.8119,1.7065,75.91
+fixed_metronome,0.6896,0.9483,2.0537,77.45
+biosync_closed_loop,0.6073,0.9827,1.0774,93.04

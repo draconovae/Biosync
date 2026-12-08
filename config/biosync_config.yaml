@@ -1,0 +1,26 @@
+sampling_rate_hz: 125.0
+
+filters:
+  resp_lowcut_hz: 0.10
+  resp_highcut_hz: 0.80
+  motor_lowcut_hz: 0.20
+  motor_highcut_hz: 3.00
+  order: 2
+
+phase_tracker:
+  resp_min_half_period_s: 0.60
+  motor_min_half_period_s: 0.35
+  ewma_alpha: 0.25
+
+controller:
+  window_sec: 10.0
+  kp: 0.08
+  kd: 0.015
+  vel_threshold: 0.15
+  base_tol_rad: 0.35
+  max_tau_shift_s: 0.35
+  ratio_candidates:
+    - [1, 1]
+    - [1, 2]
+    - [2, 1]
+    - [1, 3]
